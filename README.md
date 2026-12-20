@@ -1,5 +1,7 @@
 # Approximating the Euclidean Ball by Polytopes in Lean
 
+[![Palomar](https://data.palomar-registry.org/badges/PALOMAR-2026-12-19-000275.svg)](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000275)
+
 A Lean 4 formalization of the main theorems of Gorodzha, Hoehner, and Kur, *Approximating the Euclidean Ball by Polytopes: Surprising Rates in High Dimensions* ([arXiv:2610.34651](https://arxiv.org/abs/2610.34651)), numbered as in arXiv v2. It builds on Mathlib and [lean-convex-geometry](https://github.com/egor1729/lean-convex-geometry).
 
 ## Statements
